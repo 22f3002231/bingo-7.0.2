@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'">
+  <title>Bingo 7.0.2 &mdash; Rail-booking practice, offline for Windows</title>
+  <meta name="description" content="Bingo 7.0.2 is a free, offline-first Windows workbench for practising rail-booking workflows. Every PNR is a DEMO &mdash; no real bookings, payments or network calls.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://22f3002231.github.io/bingo-7.0.2/">
+  <meta name="theme-color" content="#0b1618">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/images/bingo-logo-64.png" type="image/png" sizes="64x64">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <link rel="preload" href="assets/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bingo 7.0.2">
+  <meta property="og:title" content="Bingo 7.0.2 &mdash; Run the booking drill. Book nothing.">
+  <meta property="og:description" content="A free, offline-first Windows practice workbench for rail-booking workflows. Every PNR starts with DEMO. No real bookings, payments or network calls.">
+  <meta property="og:url" content="https://22f3002231.github.io/bingo-7.0.2/">
+  <meta property="og:image" content="https://22f3002231.github.io/bingo-7.0.2/assets/images/tickets-workspace.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="991">
+  <meta property="og:image:alt" content="The Bingo 7.0.2 desktop workspace showing the Tickets page with a saved practice ticket.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bingo 7.0.2 &mdash; Run the booking drill. Book nothing.">
+  <meta name="twitter:description" content="A free, offline-first Windows practice workbench for rail-booking workflows. Every PNR starts with DEMO. No real bookings, payments or network calls.">
+  <meta name="twitter:image" content="https://22f3002231.github.io/bingo-7.0.2/assets/images/tickets-workspace.png">
+  <meta name="twitter:image:alt" content="The Bingo 7.0.2 desktop workspace showing the Tickets page with a saved practice ticket.">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Bingo 7.0.2 &mdash; back to top">
+        <img class="brand-mark" src="assets/images/bingo-logo-64.png" width="64" height="64" alt="">
+        <span class="brand-name">Bingo</span>
+        <span class="brand-ver" aria-hidden="true">7.0.2</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#inside">Inside the app</a>
+        <a href="#practice">Practice only</a>
+        <a href="#quickstart">Quick start</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn--signal btn--small" href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/Bingo-7.0.2-x64.exe">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="k-strong">Bingo 7.0.2</span>
+            <span class="k-sep" aria-hidden="true">/</span>
+            <span>Rail-booking practice workbench</span>
+          </p>
+
+          <h1 id="hero-title">
+            <span>Run the whole</span>
+            <span>booking drill.</span>
+            <span class="hero-em">Book nothing.</span>
+          </h1>
+
+          <p class="hero-lede">Bingo is a free, offline-first Windows workbench for rehearsing rail-booking workflows. Draft tickets, run guided practice and walk through every step &mdash; while every PNR stays a <strong>DEMO</strong>.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn--signal btn--lg" href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/Bingo-7.0.2-x64.exe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+              Download for Windows
+            </a>
+            <a class="btn btn--outline-light btn--lg" href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <span aria-hidden="true">&#8599;</span>
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </div>
+
+          <p class="version-label">v7.0.2 <span aria-hidden="true">&middot;</span> Windows x64 <span aria-hidden="true">&middot;</span> Free</p>
+
+          <ul class="hero-links" role="list">
+            <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA-256 checksums<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Release notes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+
+          <p class="hero-note">Installer is unsigned &mdash; Windows SmartScreen may show an unknown-publisher warning. <a href="#smart-screen">Read the note</a>.</p>
+        </div>
+
+        <div class="hero-stage" role="group" aria-label="Bingo 7.0.2 screenshots">
+          <figure class="shot shot--workspace">
+            <div class="shot-bar" aria-hidden="true">
+              <span class="shot-dots"><span></span><span></span><span></span></span>
+              <span class="shot-title">Bingo / Tickets</span>
+            </div>
+            <img src="assets/images/tickets-workspace.png" width="1920" height="991" fetchpriority="high" decoding="async" alt="Bingo 7.0.2 Tickets workspace showing a Mumbai weekend practice ticket from NDLS to MMCT, with Open, duplicate, copy and delete controls.">
+          </figure>
+
+          <figure class="shot shot--pnr">
+            <img src="assets/images/demo-pnr.png" width="602" height="803" decoding="async" alt="Bingo simulation result card for a practice run from NDLS to MMCT, showing a DEMO PNR and the notice that nothing was booked.">
+          </figure>
+
+          <p class="stamp" aria-hidden="true"><span>Simulation</span><span>only</span></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker">
+      <ul class="ticker-list wrap" role="list">
+        <li>Practice, not booking</li>
+        <li>Offline-first by design</li>
+        <li>Windows 10/11 x64</li>
+        <li>No licence key</li>
+        <li>Free to use</li>
+      </ul>
+    </div>
+
+    <!-- 01 / What it is -->
+    <section class="section section--what" id="what" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="idx" aria-hidden="true">01</span><span>What it is</span></p>
+          <h2 class="display-title" id="what-title">A rehearsal room for the booking routine.</h2>
+        </div>
+
+        <div class="what-grid">
+          <div class="what-copy">
+            <p class="lead">Bingo is a Windows desktop workspace with the shape of rail-booking software &mdash; tickets, timed runs, fare checkpoints, payment labels and result cards &mdash; without contacting a railway system.</p>
+            <p>Everything runs from bundled data on your PC. Draft a ticket, launch a practice run, check a simulated fare and finish with a synthetic PNR. It&rsquo;s a place to learn the clicks and build a routine. It is <strong>not</strong> a way to buy a train ticket.</p>
+          </div>
+
+          <aside class="spec-card" aria-label="Bingo 7.0.2 at a glance">
+            <div class="spec-top">
+              <span>At a glance</span>
+              <span class="spec-id">Spec / 7.0.2</span>
+            </div>
+            <dl class="spec-rows">
+              <div><dt>Platform</dt><dd>Windows 10/11 x64</dd></div>
+              <div><dt>Licence key</dt><dd>None required</dd></div>
+              <div><dt>Price</dt><dd>Free</dd></div>
+              <div><dt>In-app network</dt><dd>None</dd></div>
+              <div><dt>PNR prefix</dt><dd><strong>DEMO</strong></dd></div>
+              <div><dt>Installer</dt><dd><a href="#smart-screen">Unsigned &mdash; why?</a></dd></div>
+            </dl>
+            <p class="spec-foot"><span class="status-dot" aria-hidden="true"></span>Simulation mode &mdash; always on</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Features -->
+    <section class="section section--features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="idx" aria-hidden="true">02</span><span>What&rsquo;s inside</span></p>
+          <h2 class="display-title" id="features-title">Built to feel like the workflow. Wired to none of it.</h2>
+          <p class="section-intro">Six deliberate tools for rehearsing the routine &mdash; all running on your machine, all built around synthetic data.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">01</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h13A2.5 2.5 0 0 1 21 8.5v1.2a2.3 2.3 0 0 0 0 4.6v1.2a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 15.5v-1.2a2.3 2.3 0 0 0 0-4.6Z"/><path d="M15 7v2m0 3v2m0 3v2"/></svg>
+              </span>
+            </div>
+            <h3>Ticket workspace</h3>
+            <p>Draft tickets with bundled station and train lists, then search, sort, edit, duplicate, copy a ticket code or import it. Keep every practice run on one tidy desk.</p>
+            <p class="feature-tag">Local data</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">02</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="m10.2 8.4 5.3 3.6-5.3 3.6Z"/></svg>
+              </span>
+            </div>
+            <h3>Guarded practice runs</h3>
+            <p>Start a timed local run, confirm a simulated fare, type the practice phrase DEMO and choose a saved demo payment method. The engine returns a synthetic result card &mdash; nothing is reserved.</p>
+            <p class="feature-tag">Simulated end to end</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">03</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="6" cy="6" r="2.3"/><circle cx="18" cy="18" r="2.3"/><path d="M8.4 6H13a3.5 3.5 0 0 1 0 7h-2a3.5 3.5 0 0 0 0 7h4.6"/></svg>
+              </span>
+            </div>
+            <h3>Offline catalogues</h3>
+            <p>Plan with station and train lists that ship inside the app. They are static references for practice, not a live feed &mdash; Bingo never checks real schedules or availability.</p>
+            <p class="feature-tag">Bundled data</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">04</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 6h16M4 11h9M4 16h6"/><path d="m17.5 11.6 1.1 2.7 2.8 1.1-2.8 1.1-1.1 2.7-1.1-2.7-2.8-1.1 2.8-1.1Z"/></svg>
+              </span>
+            </div>
+            <h3>PNR AI, without the AI</h3>
+            <p>Turn plain-English trip notes into a draft ticket with a deterministic local parser. No LLM, no network call &mdash; and it can misread, so every draft is yours to review.</p>
+            <p class="feature-tag">Rule-based &middot; no LLM</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">05</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15.5" cy="7" r="2.1"/><circle cx="9" cy="17" r="2.1"/></svg>
+              </span>
+            </div>
+            <h3>Local setup pages</h3>
+            <p>Profiles, demo payment labels, syntax-checked proxy labels and method cards live in local setup pages. They hold display data only: no credentials, no live gateway, no token issued.</p>
+            <p class="feature-tag">Labels only</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-no" aria-hidden="true">06</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7.2a4 4 0 0 1 8 0V10"/><path d="M12 14v2.4"/></svg>
+              </span>
+            </div>
+            <h3>Encrypted export &amp; import</h3>
+            <p>Back up the workspace to a password-protected local file using AES-256-GCM, then merge or replace collections. The password is never stored &mdash; and it cannot be recovered.</p>
+            <p class="feature-tag">AES-256-GCM backups</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Practice only -->
+    <section class="section section--practice" id="practice" aria-labelledby="practice-title">
+      <div class="practice-rail" aria-hidden="true"></div>
+      <span class="practice-watermark" aria-hidden="true">DEMO</span>
+      <div class="wrap practice-inner">
+        <div class="practice-head">
+          <p class="eyebrow eyebrow--light"><span class="idx" aria-hidden="true">03</span><span>Practice only</span></p>
+          <h2 class="display-title" id="practice-title">No real ticket can be bought with Bingo. <em>That&rsquo;s the point.</em></h2>
+          <p class="practice-lede">Bingo 7.0.2 is a simulator. Every generated PNR starts with <strong>DEMO</strong>, carries a simulation stamp and is not valid for travel, inquiry or refund. Use it to learn the workflow &mdash; nothing more.</p>
+        </div>
+
+        <ul class="practice-grid" role="list">
+          <li class="practice-item">
+            <span class="practice-no" aria-hidden="true">01</span>
+            <h3>Every PNR is a DEMO</h3>
+            <p>Result cards are synthetic references produced by an offline practice engine. No reservation is created anywhere.</p>
+          </li>
+          <li class="practice-item">
+            <span class="practice-no" aria-hidden="true">02</span>
+            <h3>Nothing is connected</h3>
+            <p>No IRCTC access, real bookings, live fares or availability, payments, token issuance, proxy transport, or in-app network operations.</p>
+          </li>
+          <li class="practice-item">
+            <span class="practice-no" aria-hidden="true">03</span>
+            <h3>No real secrets</h3>
+            <p>Use invented names and demo labels only. Never enter account passwords, card or UPI details, or other real credentials.</p>
+          </li>
+          <li class="practice-item">
+            <span class="practice-no" aria-hidden="true">04</span>
+            <h3>Unofficial &amp; unsigned</h3>
+            <p>An independent project, not an IRCTC service. The installer is unsigned, so SmartScreen may warn you. Download only from this repository&rsquo;s <a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Releases page<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+          </li>
+        </ul>
+
+        <div class="practice-foot">
+          <p>Need to travel for real? Use IRCTC or an authorised booking channel. Bingo can&rsquo;t sell you a ticket.</p>
+          <a class="text-link-light" href="#quickstart">See how to install <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Inside the app -->
+    <section class="section section--inside" id="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="idx" aria-hidden="true">04</span><span>Inside the app</span></p>
+          <h2 class="display-title" id="inside-title">Rehearsal, made visible.</h2>
+          <p class="section-intro">Actual captures from the Bingo 7.0.2 desktop app in a test workspace. This is where the practice happens.</p>
+        </div>
+
+        <figure class="gallery-shot gallery-feature">
+          <div class="screen">
+            <div class="screen-bar" aria-hidden="true">
+              <span class="sq"></span>
+              <span class="plate">Tickets workspace</span>
+              <span class="meta">Fig. 01 / 03</span>
+            </div>
+            <img src="assets/images/tickets-workspace.png" width="1920" height="991" loading="lazy" decoding="async" alt="The Bingo Tickets workspace with a saved Mumbai weekend practice ticket: NDLS to MMCT, train 12951, class 3A, quota TQ, with Open, edit, duplicate, copy and delete controls.">
+          </div>
+          <figcaption><span class="cap-no">Fig. 01</span><span>One desk for every practice ticket &mdash; open a saved ticket to start a simulated run.</span></figcaption>
+        </figure>
+
+        <div class="gallery-flow">
+          <div class="flow-copy">
+            <p class="plate-label">The run, end to end</p>
+            <h3>From draft to DEMO card.</h3>
+            <p>Open a saved ticket to start a timed local run. At the fare checkpoint, continue with the practice phrase DEMO and choose a demo payment method. A few moments later, Bingo issues a fresh synthetic PNR.</p>
+            <ol class="flow-list" role="list">
+              <li><span class="n" aria-hidden="true">01</span><span>Confirm the simulated fare</span></li>
+              <li><span class="n" aria-hidden="true">02</span><span>Type the practice phrase DEMO</span></li>
+              <li><span class="n" aria-hidden="true">03</span><span>Choose a saved demo payment method</span></li>
+              <li><span class="n" aria-hidden="true">04</span><span>Receive a DEMO result card</span></li>
+            </ol>
+          </div>
+
+          <figure class="gallery-shot">
+            <div class="screen">
+              <div class="screen-bar" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="plate">Fare checkpoint</span>
+                <span class="meta">Fig. 02 / 03</span>
+              </div>
+              <img src="assets/images/fare-found.png" width="602" height="803" loading="lazy" decoding="async" alt="Bingo&rsquo;s simulated fare dialog: fare found for the NDLS Tejas Raj in class 3A with one passenger, showing a total of 1,245 rupees and a note that no real availability, fare or reservation is involved.">
+            </div>
+            <figcaption><strong>Simulated fare</strong>A figure from the offline demo table &mdash; the class&rsquo;s base fare times passengers, not a live quote.</figcaption>
+          </figure>
+
+          <figure class="gallery-shot">
+            <div class="screen">
+              <div class="screen-bar" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="plate">Result card</span>
+                <span class="meta">Fig. 03 / 03</span>
+              </div>
+              <img src="assets/images/demo-pnr.png" width="602" height="803" loading="lazy" decoding="async" alt="Bingo result card showing a synthetic DEMO PNR, a &lsquo;not valid for travel&rsquo; watermark, an &lsquo;Offline simulation &mdash; nothing booked&rsquo; notice and a Simulated fare label.">
+            </div>
+            <figcaption><strong>DEMO result</strong>A synthetic PNR stamped as a simulation and watermarked &ldquo;not valid for travel&rdquo;. Nothing is booked.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Quick start -->
+    <section class="section section--start" id="quickstart" aria-labelledby="start-title">
+      <div class="wrap">
+        <div class="start-grid">
+          <div class="start-copy">
+            <p class="eyebrow"><span class="idx" aria-hidden="true">05</span><span>Quick start</span></p>
+            <h2 class="display-title" id="start-title">From download to desk in four steps.</h2>
+            <p class="section-intro">No account, no licence key, no terminal. Here&rsquo;s the whole install.</p>
+
+            <div class="start-cta">
+              <a class="btn btn--signal btn--lg" href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/Bingo-7.0.2-x64.exe">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+                Download for Windows
+              </a>
+            </div>
+            <p class="version-label version-label--light">v7.0.2 <span aria-hidden="true">&middot;</span> Windows x64 <span aria-hidden="true">&middot;</span> Free</p>
+
+            <ul class="start-links" role="list">
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA-256 checksums<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Release notes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
+
+            <p class="compat">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 5.4 10.6 4.4v7.1H3zM11.6 4.2 21 3v8.5h-9.4zM3 12.5h7.6v7.1L3 18.6zM11.6 12.5H21V21l-9.4-1.3z"/></svg>
+              <span>Windows 10/11 x64 only. No other platform downloads are offered.</span>
+            </p>
+          </div>
+
+          <ol class="steps" role="list">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <div>
+                <h3>Download the installer</h3>
+                <p>Choose <strong>Download for Windows</strong> to fetch <code>Bingo-7.0.2-x64.exe</code> from the latest GitHub Release, or pick it up on the <a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Releases page<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <div>
+                <h3>Run the installer</h3>
+                <p>Open the downloaded <code>.exe</code>. It is unsigned, so Windows SmartScreen may show an unknown-publisher warning. <a href="#smart-screen">What that means</a>.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <div>
+                <h3>Choose a folder</h3>
+                <p>Pick where Bingo should be installed, then let the installer finish. No extra tools or runtime are needed.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <div>
+                <h3>Open Bingo</h3>
+                <p>Launch it from the shortcut the installer created. It opens straight into the workspace &mdash; no licence key required, and no sign-in or setup.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="release-card">
+          <div class="release-main">
+            <p class="release-label"><span class="sq" aria-hidden="true"></span>Download details <span class="sep" aria-hidden="true">/</span> <span class="muted">Latest GitHub release</span></p>
+            <h3>Bingo 7.0.2 &mdash; Windows x64</h3>
+            <dl class="release-facts">
+              <div><dt>Installer</dt><dd>Bingo-7.0.2-x64.exe</dd></div>
+              <div><dt>Platform</dt><dd>Windows 10/11 &middot; x64</dd></div>
+              <div><dt>Price</dt><dd>Free</dd></div>
+              <div><dt>Signing</dt><dd>Unsigned</dd></div>
+            </dl>
+          </div>
+          <div class="release-verify">
+            <p class="release-label">Optional integrity check <span class="sep" aria-hidden="true">/</span> <span class="muted">PowerShell</span></p>
+            <pre><code>Get-FileHash .\Bingo-7.0.2-x64.exe -Algorithm SHA256</code></pre>
+            <p>Compare the hash with the entry for <code>Bingo-7.0.2-x64.exe</code> in <a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt<span class="visually-hidden"> (opens in a new tab)</span></a> from the same release.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / FAQ -->
+    <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="faq-aside">
+          <p class="eyebrow"><span class="idx" aria-hidden="true">06</span><span>FAQ</span></p>
+          <h2 class="display-title" id="faq-title">Questions, answered plainly.</h2>
+          <p>No licence key, no account, no network tricks. If something here is still unclear, the source is public.</p>
+          <a class="btn btn--outline-dark" href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span class="faq-no" aria-hidden="true">01</span>
+              <span class="faq-q">Is Bingo a real booking app?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p><strong>No.</strong> Bingo 7.0.2 is a simulator for practising the rail-booking workflow. Fares come from an offline demo table, runs are timed on your PC, and every PNR it generates starts with <strong>DEMO</strong>. No ticket is issued, and nothing it produces is valid for travel, inquiry or refund.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="smart-screen" open>
+            <summary>
+              <span class="faq-no" aria-hidden="true">02</span>
+              <span class="faq-q">Why does Windows show a warning when I install it?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>The installer is unsigned, so Windows SmartScreen may show an unknown-publisher warning. There is no verified publisher identity or digital signature to claim here. Download Bingo only from this repository&rsquo;s <a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Releases page<span class="visually-hidden"> (opens in a new tab)</span></a>, and optionally compare the installer&rsquo;s SHA-256 hash with <a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt<span class="visually-hidden"> (opens in a new tab)</span></a> from the same release. If you are not comfortable running an unsigned installer, don&rsquo;t install it.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">03</span>
+              <span class="faq-q">Do I need a licence key or an account?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>No. The legacy licence gate was removed for this release, so Bingo opens straight into the tickets workspace. There is no sign-in, activation key or account to create.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">04</span>
+              <span class="faq-q">Does Bingo work without an internet connection?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Bingo is designed to be offline-first: station and train catalogues ship with the app, and there are no in-app network operations. You only need a connection to download the installer or to visit GitHub for releases, checksums and source.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">05</span>
+              <span class="faq-q">What do I need to run it?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Windows 10 or Windows 11, 64-bit (x64). Bingo 7.0.2 is distributed as a Windows x64 desktop installer only; no macOS, Linux or ARM builds are offered here.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">06</span>
+              <span class="faq-q">Is my practice data private?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Your workspace is stored locally on your PC and isn&rsquo;t sent anywhere by Bingo. Treat it as a notebook rather than a vault: data at rest isn&rsquo;t encrypted, so don&rsquo;t enter real passwords, PINs, card numbers or other secrets. Exported backups can be password-protected with AES-256-GCM; a lost backup password cannot be recovered.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">07</span>
+              <span class="faq-q">What is PNR AI &mdash; and is it an LLM?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>No. PNR AI is a deterministic local parser that turns limited plain-English trip notes into a draft ticket. It uses the bundled station and train lists, makes no network or LLM calls, and can misread requests. Review every draft in the ticket form before saving it.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-no" aria-hidden="true">08</span>
+              <span class="faq-q">Is the project open source?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. <a href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">Source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>. New code is MIT-licensed; some original artwork, fonts and data keep their own terms (the fonts are under the SIL OFL 1.1). Bingo is an unofficial project and isn&rsquo;t affiliated with or endorsed by IRCTC or the original Bingo publisher.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#top" aria-label="Bingo 7.0.2 &mdash; back to top">
+            <img class="brand-mark" src="assets/images/bingo-logo-64.png" width="64" height="64" alt="">
+            <span class="brand-name">Bingo</span>
+            <span class="brand-ver" aria-hidden="true">7.0.2</span>
+          </a>
+          <p class="footer-tagline">A simulator for the booking routine. No tickets. No network. No surprises.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h2 class="footer-heading">Explore</h2>
+            <ul role="list">
+              <li><a href="#what">What it is</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#inside">Inside the app</a></li>
+              <li><a href="#quickstart">Quick start</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Get Bingo</h2>
+            <ul role="list">
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/Bingo-7.0.2-x64.exe">Download for Windows</a></li>
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest" target="_blank" rel="noopener noreferrer">Release notes<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA-256 checksums<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Project</h2>
+            <ul role="list">
+              <li><a href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">Source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="#practice">Practice-only policy</a></li>
+              <li><a href="#smart-screen">Unsigned installer</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-legal">
+        <p>Bingo 7.0.2 is an unofficial, independent project &mdash; not affiliated with or endorsed by IRCTC or the original Bingo publisher. It is a simulator: every PNR begins with DEMO and no actual ticket can be bought with it.</p>
+        <p>New source code is MIT-licensed. Some original artwork, fonts and data keep their own terms; the bundled fonts are under the SIL OFL 1.1, with licence texts included in the repository. <a href="https://github.com/22f3002231/bingo-7.0.2" target="_blank" rel="noopener noreferrer">Source on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Bingo 7.0.2 &middot; Windows 10/11 x64</span>
+        <span>Static HTML &amp; CSS &middot; Ready for GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

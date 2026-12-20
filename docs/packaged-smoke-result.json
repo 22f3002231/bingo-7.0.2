@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "executable": "release\\win-unpacked\\Bingo.exe",
+  "profile": "tests\\e2e\\.user-data\\packaged-1797756396328",
+  "harness": "Chromium DevTools Protocol (works with production inspector fuse disabled)",
+  "checks": [
+    "Production Electron fuse wire matches the hardened policy (all 8 configured states)",
+    "Packaged preload/contextBridge exposes app info from the confined bingo://app origin",
+    "Licence-free renderer boots from app.asar; no licence namespace is exposed",
+    "Packaged News page renders original-link buttons and rejects arbitrary URLs",
+    "Packaged Original Live Tools show 10 groups / 114 actions and the disabled-gateway error",
+    "A second compact BrowserWindow loads from the packaged app",
+    "Compact booking window keeps its explicit 620 × 850 bounds",
+    "No renderer console or page errors were recorded"
+  ],
+  "consoleErrors": [],
+  "startedAt": "2026-12-20T08:46:36.328Z",
+  "fuseWire": {
+    "0": 48,
+    "1": 49,
+    "2": 48,
+    "3": 48,
+    "4": 49,
+    "5": 49,
+    "6": 48,
+    "7": 48
+  },
+  "finishedAt": "2026-12-20T08:46:39.290Z"
+}

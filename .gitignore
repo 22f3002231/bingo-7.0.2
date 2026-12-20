@@ -1,0 +1,17 @@
+node_modules/
+out/
+release/
+coverage/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+tests/e2e/.user-data/
+tests/e2e/.screenshots/
+.tmp/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.cer
