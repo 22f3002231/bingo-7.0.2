@@ -1,0 +1,7 @@
+# Bingo 7.0.2 landing page
+# https://22f3002231.github.io/bingo-7.0.2/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://22f3002231.github.io/bingo-7.0.2/sitemap.xml
